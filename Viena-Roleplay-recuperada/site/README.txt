@@ -1,1 +1,1 @@
-Esta pasta é o artefato público do site. O workflow GitHub Actions traz style.css, app.js e uploads do repositório original alaska-ui/viena-regras1 e acrescenta as correções do cursor e da renderização dos capítulos.
+Esta pasta é o site publicado, com regras, CSS, JavaScript e imagens. O workflow do GitHub Actions publica o conteúdo dela sem alterar nada.
